@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API Error Handling</title>
+</head>
+<body>
+    <script>
+        //   Task 8 – API Error Handling
+
+        // Create a program that:
+        // Fetch API data.
+        // If success → print "Data received".
+        // If error → print "Server Error".
+        // Always print "Process Completed" using .finally().
+
+        fetch("https://jsonplaceholder.typicode.com/todos/").then((response) => {
+            return response.json()
+        })
+            .then(data => {
+                console.log("Data received");
+            })
+            .catch(error => {
+                console.log("Server Error");
+            })
+            .finally(() => {
+                console.log("Process Completed");
+            });
+    </script>
+</body>
+</html>

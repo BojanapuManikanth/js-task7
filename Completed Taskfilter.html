@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Completed Task Filter</title>
+</head>
+<body>
+    <script>
+        //  Task 7 – Completed Task Filter
+
+        // From the same API:
+        // Requirements:
+        // Print only tasks where:
+        // completed = true
+
+        fetch("https://jsonplaceholder.typicode.com/todos/").then((response) => {
+            return response.json()
+        })
+            .then((data) => {
+                data.forEach((todo) => {
+                    if (todo.completed === true) {
+                        console.log(todo.title);
+                    }
+                });
+            });
+
+    </script>
+</body>
+</html>

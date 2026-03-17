@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Automatic Notification System</title>
+</head>
+<body>
+    <script>
+        // Task 4 – Automatic Notification System
+        // Create a program that sends a reminder every 5 seconds.
+
+        // Requirements:
+        // Print "Take a short break" every 5 seconds.
+        // Stop the reminder after 20 seconds.
+        // Use:
+        // setInterval()
+        // clearInterval()
+
+        let reminder = setInterval(function () {
+            console.log("Take a short break");
+        }, 5000);
+
+        setTimeout(function () {
+            clearInterval(reminder);
+            console.log("Reminder stopped");
+        }, 20000);
+
+    </script>
+</body>
+</html>

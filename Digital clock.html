@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock </title>
+</head>
+<body>
+     <script>
+        // Task 1 – Digital Clock (Real-Time Time Display)
+        // Create a program that shows the current time every second.
+
+        // Requirements:
+
+        // 1. Use Date() to get current time.
+        // 2. Print hours : minutes : seconds.
+        // 3. Update the time every 1 second using setInterval().
+
+        setInterval(function () {
+
+            let date1 = new Date()
+
+            console.log(date1);
+            let hours = date1.getHours()
+            let minutes = date1.getMinutes();
+            let seconds = date1.getSeconds();
+            console.log(hours + ":" + minutes + ":" + seconds);
+
+        }, 1000)
+
+    </script>
+</body>
+</html>
